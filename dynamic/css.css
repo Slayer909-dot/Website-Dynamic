@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+nav {
+  background: #0338fb;
+  padding: 20px;
+  text-align: center;
+}
+nav:hover {
+  /* background-color: cadetblue; */
+  color: gray;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+nav a:hover {
+  background-color: aliceblue;
+  padding: 20px;
+  color: aqua;
+}
+
+nav a:hover {
+  color: rgb(14, 14, 14);
+}
+
+/* Box Style */
+.box {
+  width: 45%;
+  max-width: 900px;
+  background: white;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.box img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.box p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  position: relative;
+}
+
+/* បន្ទាត់ (hidden ដំបូង) */
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background: rgb(57, 249, 4);
+  transition: width 0.3s ease;
+}
+
+/* ពេល hover */
+nav a:hover::after {
+  width: 100%;
+}
